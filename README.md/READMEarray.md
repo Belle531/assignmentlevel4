@@ -84,7 +84,7 @@ node advancejs1.js
 4. Run the code again with:
 
 bash
-node advancejs1.js
+node array.js
 
 ## Notes
 
